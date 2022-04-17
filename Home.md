@@ -1,0 +1,2 @@
+Welcome to the cgminer wiki!
+im brand spankin new to crypto mining and havent had a computer in years and now i have a amd radeon graphics card now and i also am trying to find the most profitable way to use it and cgminer seems to be the way! i downloaded it and everything i just need a good walk thru maybe on how to use thew cmd box for a complete noob!thanks
